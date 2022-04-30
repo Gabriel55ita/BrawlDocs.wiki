@@ -2,6 +2,7 @@
 
 ***
 
+## Client
 | Packet | ID | Hex ID |
 | ------- | -- | ------ |
 | ClientHelloMessage | 10100 | 0x2774 |
@@ -10,5 +11,7 @@
 | CreateAccountMessage | 10103 | 0x2777 |
 | ClientCapabilitiesMessage | 10107 | 0x277b |
 | KeepAliveMessage | 10108 | 0x277c |
+
+## Server
 
 W.I.P
