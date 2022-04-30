@@ -1,10 +1,11 @@
 # CSV IDs
 
+### Credits to [Enjoyop](https://github.com/Enjoyop) for some IDs
 ***
-
 
 | File | ID |
 | ---- | -- |
+| locales.csv | 1 |
 | projectiles.csv | 6 |
 | effects.csv | 7 |
 | locations.csv | 15 |
