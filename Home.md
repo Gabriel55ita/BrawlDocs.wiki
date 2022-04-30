@@ -1,3 +1,3 @@
-Packets used by Home Screen
+# Welcome to the ShellyDocs Wiki!
 
-* OwnHomeDataMessage
+Here i will documentate packets, ids, commands, ect. used by brawl!
