@@ -1,6 +1,6 @@
 # CSV IDs
 
-### Credits to [Enjoyop](https://github.com/Enjoyop) for some IDs
+Credits to [Enjoyop](https://github.com/Enjoyop) for some IDs
 ***
 
 | File | ID |
