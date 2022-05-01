@@ -18,5 +18,8 @@ Version: `v43.229`
 W.I.P
 
 ## Server
+| Packet | ID | Hex ID |
+| ------- | -- | ------ |
+| OwnHomeDataMessage | 24101 | 0x5e25 |
 
 W.I.P
