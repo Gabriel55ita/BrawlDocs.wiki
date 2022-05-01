@@ -12,6 +12,8 @@
 | ClientCapabilitiesMessage | 10107 | 0x277b |
 | KeepAliveMessage | 10108 | 0x277c |
 
+W.I.P
+
 ## Server
 
 W.I.P
