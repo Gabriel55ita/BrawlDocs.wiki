@@ -1,4 +1,4 @@
-# Welcome to the ShellyDocs Wiki!
+# Welcome to the BrawlDocs Wiki!
 
 Here i will documentate packets, ids, commands, ect. used by brawl!
 
