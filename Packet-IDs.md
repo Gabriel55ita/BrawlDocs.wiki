@@ -1,6 +1,6 @@
-### Credits to the [BSDS Team](https://discord.gg/ErmZwQVRPH) for some ids.
+## Credits to the [BSDS Team](https://discord.gg/ErmZwQVRPH) for some ids.
 
-# Version: `v43.229`
+### Version: `v43.229`
 ***
 
 ## Client
