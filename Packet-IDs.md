@@ -12,6 +12,7 @@ Version: `v43.229`
 | CreateAccountMessage | 10103 | 0x2777 |
 | ClientCapabilitiesMessage | 10107 | 0x277b |
 | KeepAliveMessage | 10108 | 0x277c |
+| UdpCheckConnectionMessage | 10109 | 0x277d |
 
 W.I.P
 
