@@ -13,6 +13,7 @@ Version: `v43.229`
 | ClientCapabilitiesMessage | 10107 | 0x277b |
 | KeepAliveMessage | 10108 | 0x277c |
 | UdpCheckConnectionMessage | 10109 | 0x277d |
+| AnalyticEventMessage | 10110 | 0x277e |
 
 W.I.P
 
