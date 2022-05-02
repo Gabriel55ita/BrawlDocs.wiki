@@ -1,4 +1,4 @@
-Credits to the [BSDS Team](https://discord.gg/ErmZwQVRPH) for some ids.
+Credits to the [BSDS Team](https://discord.gg/ErmZwQVRPH) for some ids and command names.
 
 Version: `v43.229`
 ***
@@ -26,6 +26,9 @@ Version: `v43.229`
 | LogicTransactionRevokedCommand | 208 |
 | LogicKeyPoolChangedCommand | 209 |
 | LogicIAPChangedCommand | 210 |
+| LogicOffersChangedCommand | 211 |
+| LogicPlayerDataChangedCommand | 212 |
+| LogicInviteBlockingChangedCommand | 213 |
 
 
 W.I.P
