@@ -29,6 +29,16 @@ Version: `v43.229`
 | LogicOffersChangedCommand | 211 |
 | LogicPlayerDataChangedCommand | 212 |
 | LogicInviteBlockingChangedCommand | 213 |
-
+| LogicGemNameChangeStateChangedCommand | 214 |
+| LogicSetSupportedCreatorCommand | 215 |
+| LogicCooldownExpiredCommand | 216 |
+| LogicProLeagueSeasonChangedCommand | 217 |
+| LogicBrawlPassSeasonChangedCommand | 218 |
+| LogicBrawlPassUnlockedCommand | 219 |
+| LogicHerowinQuestsChangedCommand | 220 |
+| LogicTeamChatMuteStateChangedCommand | 221 |
+| LogicRankedSeasonChangedCommand | 222 |
+| LogicCooldownAddedCommand | 223 |
+| LogicSetESportsHubNotificationCommand | 224 |
 
 W.I.P
