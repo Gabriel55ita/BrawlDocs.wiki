@@ -9,6 +9,19 @@ Version: `v43.229`
 | LogicGatchaCommand | 500 |
 | LogicClaimDailyRewardCommand | 503 |
 | LogicSendAllianceMailCommand | 504 |
+| LogicSetPlayerThumbnailCommand | 505 |
+| LogicSelectSkinCommand | 506 |
+| LogicUnlockSkinCommand | 507 |
+| LogicChangeControlModeCommand | 508 |
+| LogicPurchaseDoubleCoinsCommand | 509 |
+| LogicHelpOpenedCommand | 511 | 
+| LogicToggleInGameHintsCommand | 512 |
+| LogicDeleteNotificationCommand | 514 |
+| LogicClearShopTickersCommand | 515 |
+| LogicClaimRankUpRewardCommand | 517 |
+| LogicPurchaseTicketsCommand | 518 |
+| LogicPurchaseOfferCommand | 519 |
+| LogicLevelUpCommand | 520 |
 | ... | ... |
 | LogicSelectGroupSkinCommand | 542 |
 
@@ -40,5 +53,3 @@ Version: `v43.229`
 | LogicRankedSeasonChangedCommand | 222 |
 | LogicCooldownAddedCommand | 223 |
 | LogicSetESportsHubNotificationCommand | 224 |
-
-W.I.P
