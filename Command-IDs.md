@@ -22,6 +22,11 @@ Version: `v43.229`
 | LogicPurchaseTicketsCommand | 518 |
 | LogicPurchaseOfferCommand | 519 |
 | LogicLevelUpCommand | 520 |
+| LogicPurchaseHeroLvlUpMaterialCommand | 521 |
+| LogicHeroSeenCommand | 522 |
+| LogicClaimAdRewardCommand | 523 |
+| LogicVideoStartedCommand | 524 |
+| LogicSelectCharacterCommand | 525 |
 | ... | ... |
 | LogicSelectGroupSkinCommand | 542 |
 
