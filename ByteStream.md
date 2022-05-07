@@ -5,12 +5,22 @@
 
 ### Commonly Used Functions in the Packets
 
+**Write Data**
 | Function Name |
 | ------------- |
 | writeByte |
 | writeBoolean |
 | writeInt |
-| writeVInt |
+| writeVInt (also called varint) |
 | writeDataReference |
 | writeLong |
-| more... |
+
+**Read Data**
+| Function Name |
+| ------------- |
+| readByte |
+| readBoolean |
+| readInt |
+| readVInt (also called varint) |
+| readDataReference |
+| readLong |
