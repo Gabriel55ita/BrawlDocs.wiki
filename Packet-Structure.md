@@ -1,7 +1,5 @@
 ## Packet Structure
 
-***
-
 **Brawl Stars Packets follows this structure:**
 
 | Packet ID | Packet Length | Packet Version | Payload |
