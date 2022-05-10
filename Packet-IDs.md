@@ -14,6 +14,8 @@ Version: `v43.229`
 | KeepAliveMessage | 10108 | 0x277c |
 | UdpCheckConnectionMessage | 10109 | 0x277d |
 | AnalyticEventMessage | 10110 | 0x277e |
+| AccountIdentifiersMessage | 10111 | 0x277f |
+| AuthenticationCheckMessage | 10112 | 0x2780 |
 
 W.I.P
 
