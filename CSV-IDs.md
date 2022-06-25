@@ -1,13 +1,16 @@
 # CSV IDs
 
-Credits to [Enjoyop](https://github.com/Enjoyop) for some IDs
+Credits to [Enjoyop](https://github.com/Enjoyop) and Risporce for most of the IDs
 ***
 
 | File | ID |
 | ---- | -- |
+| texts_patch.csv | 0 |
 | locales.csv | 1 |
 | billing_packages.csv | 2 |
 | globals.csv | 3 |
+| sounds.csv | 4 |
+| resources.csv | 5 |
 | projectiles.csv | 6 |
 | effects.csv | 7 |
 | alliance_badges.csv | 8 |
@@ -15,6 +18,7 @@ Credits to [Enjoyop](https://github.com/Enjoyop) for some IDs
 | health_bars.csv | 11 |
 | music.csv | 12 |
 | credits.csv | 13 |
+| regions.csv | 14 |
 | locations.csv | 15 |
 | characters.csv | 16 |
 | area_effects.csv | 17 |
