@@ -8,4 +8,8 @@ Here i will documentate packets, ids, commands, ect. used by Brawl!
 * [Packet Structure](https://github.com/Gabriel55ita/BrawlDocs/wiki/Packet-Structure)
 * [ByteStream](https://github.com/Gabriel55ita/BrawlDocs/wiki/ByteStream)
 
+Extra
+
+* [Tools](https://github.com/Gabriel55ita/BrawlPackets/wiki/Tools)
+
 New stuff soon!
