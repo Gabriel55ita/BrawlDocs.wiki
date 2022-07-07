@@ -4,7 +4,7 @@ Usage Example: `IDUtils.id2Tag(256);`
 
 Output: `#2PP`
 
-### ⚠️ Disclaimer: The original code is from [Icaro](https://github.com/IsaaSooBarr), i ported it to Java.
+### ⚠️ Disclaimer: the original code is from [Icaro](https://github.com/IsaaSooBarr), I ported it to Java.
 
 ***
 
