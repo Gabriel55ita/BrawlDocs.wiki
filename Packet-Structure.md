@@ -4,7 +4,7 @@
 
 | Packet ID | Packet Length | Packet Version | Payload |
 | --------- | ------------- | -------------- | ------- |
-| Short (16 bit) | Int (32 bit) | Short (16 bit) | Data |
+| Short (16 bit) | Int (24 bit) | Short (16 bit) | Data |
 
 ***
 ### Crypto
