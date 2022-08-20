@@ -1,6 +1,6 @@
 ## ByteStream
 
-> ByteStream is a set of functions used by Brawl Stars to input and output a sequence of bytes (also called byte array).
+> ByteStream is a set of functions used by Brawl Stars to input/output a sequence of bytes (also called byte array).
 ***
 
 **Write Data**
