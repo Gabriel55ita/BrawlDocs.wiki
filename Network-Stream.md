@@ -33,4 +33,14 @@ more..
 | readString |
 | readStringReference |
 
-more..
+TODO: Page Rework
+
+
+***
+
+## ByteStreamHelper
+
+> Helper functions for ByteStream.
+
+***
+
