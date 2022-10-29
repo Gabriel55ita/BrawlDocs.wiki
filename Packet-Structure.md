@@ -1,4 +1,4 @@
-## Packet Structure
+## Packet Structure (PiranhaMessage)
 
 **Brawl Stars Packets Header follows this structure:**
 
