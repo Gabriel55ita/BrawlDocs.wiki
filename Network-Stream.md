@@ -3,44 +3,67 @@
 > ByteStream is a set of functions used by Brawl Stars to input/output a sequence of bytes (also called byte array).
 ***
 
-**Write Data**
+**Functions**
 | Function Name |
 | ------------- |
-| writeByte |
-| writeBytes |
-| writeBoolean |
-| writeInt16 |
-| writeInt24 |
-| writeInt |
-| writeVInt |
-| writeDataReference |
-| writeLong |
-| writeString |
-| writeStringReference |
-
-more..
-
-**Read Data**
-| Function Name |
-| ------------- |
-| readByte |
-| readBytes |
-| readBoolean |
-| readInt |
-| readVInt |
-| readDataReference |
-| readLong |
-| readString |
-| readStringReference |
-
-TODO: Page Rework
-
+| ByteStream::destruct |
+| ByteStream::isCheckSumOnlyMode |
+| ByteStream::isByteStream |
+| ByteStream::writeByte |
+| ByteStream::writeBytes |
+| ByteStream::writeBytesWithoutLength |
+| ByteStream::writeBoolean |
+| ByteStream::writeInt16 |
+| ByteStream::writeInt24 |
+| ByteStream::writeShort |
+| ByteStream::writeInt |
+| ByteStream::writeVInt |
+| ByteStream::writeVLong |
+| ByteStream::writeLongLong |
+| ByteStream::writeString |
+| ByteStream::writeFilteredString |
+| ByteStream::writeStringReference |
+| ByteStream::writeFilteredStringReference |
+| ByteStream::readByte |
+| ByteStream::readBytes |
+| ByteStream::readBytesLength |
+| ByteStream::readBoolean |
+| ByteStream::readInt8 |
+| ByteStream::readInt16 |
+| ByteStream::readInt24 |
+| ByteStream::readShort |
+| ByteStream::readInt |
+| ByteStream::readVInt |
+| ByteStream::readVLong |
+| ByteStream::readLongLong |
+| ByteStream::readLong |
+| ByteStream::readString |
+| ByteStream::readFilteredString |
+| ByteStream::readStringReference |
+| ByteStream::readFilteredStringReference |
 
 ***
 
 ## ByteStreamHelper
 
 > Helper functions for ByteStream.
-
 ***
 
+**Functions**
+
+| Function Name |
+| ------------- |
+| ByteStreamHelper::decompress |
+| ByteStreamHelper::compress |
+| ByteStreamHelper::readGlobalID |
+| ByteStreamHelper::writeGlobalID |
+| ByteStreamHelper::decodeLogicLong |
+| ByteStreamHelper::encodeLogicLong |
+| ByteStreamHelper::writeLogicLong |
+| ByteStreamHelper::readBattlePlayerMap |
+| ByteStreamHelper::writeBattlePlayerMap |
+| ByteStreamHelper::encodeIntList |
+| ByteStreamHelper::readIntList |
+| ByteStreamHelper::writeIntList |
+| ByteStreamHelper::readDataReference |
+| ByteStreamHelper::writeDataReference |
