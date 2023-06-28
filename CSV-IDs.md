@@ -1,6 +1,6 @@
 # CSV IDs
 
-Credits to [Enjoyop](https://github.com/Enjoyop) and Risporce for most of the IDs
+Credits to [Enjoyop](https://github.com/Enjoyop) and [Risporce](https://github.com/risporce) for most of the IDs
 ***
 
 | File | ID |
