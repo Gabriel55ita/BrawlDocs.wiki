@@ -67,3 +67,5 @@ Credits to [Enjoyop](https://github.com/Enjoyop) and Risporce for most of the ID
 | sprays.csv | 68 |
 | shop_panel_layouts.csv | 69 |
 | shop_style_sets.csv | 70 |
+| gear_rarities.csv | 71 |
+| fame_tiers.csv | 72 |
