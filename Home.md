@@ -6,7 +6,7 @@ This is the start of the Brawl Stars Documentation, a wiki page that can be usef
 * [Commands](https://github.com/Gabriel55ita/BrawlPackets/wiki/Command-IDs)
 * [CSVs](https://github.com/Gabriel55ita/BrawlPackets/wiki/CSV-IDs)
 * [Packet Structure](https://github.com/Gabriel55ita/BrawlDocs/wiki/Packet-Structure)
-* [ByteStream](https://github.com/Gabriel55ita/BrawlDocs/wiki/ByteStream)
+* [ByteStream](https://github.com/Gabriel55ita/BrawlDocs/wiki/Network-Stream#bytestream)
 
 Extra
 
