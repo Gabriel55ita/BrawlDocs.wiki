@@ -1,6 +1,6 @@
 # Welcome to the BrawlDocs Wiki!
 
-Here i will documentate packets, ids, commands, ect. used by Brawl!
+This is the start of the Brawl Stars Documentation, a wiki page that can be useful for starters.
 
 * [Packets](https://github.com/Gabriel55ita/BrawlPackets/wiki/Packet-IDs)
 * [Commands](https://github.com/Gabriel55ita/BrawlPackets/wiki/Command-IDs)
