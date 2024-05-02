@@ -10,6 +10,6 @@ This is the start of the Brawl Stars Documentation, a wiki page that can be usef
 
 Extra
 
-* [Tools](https://github.com/Gabriel55ita/BrawlPackets/wiki/Tools)
+* [Tools](https://github.com/Gabriel55ita/BrawlDocs/wiki/Tools)
 
 New stuff soon!
