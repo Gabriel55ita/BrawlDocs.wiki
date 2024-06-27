@@ -15,6 +15,7 @@ Credits to [Enjoyop](https://github.com/Enjoyop) and [Risporce](https://github.c
 | effects.csv | 7 |
 | alliance_badges.csv | 8 |
 | client_globals.csv | 9 |
+| particle_emitters.csv | 10 |
 | health_bars.csv | 11 |
 | music.csv | 12 |
 | credits.csv | 13 |
@@ -46,6 +47,10 @@ Credits to [Enjoyop](https://github.com/Enjoyop) and [Risporce](https://github.c
 | name_colors.csv | 43 |
 | skin_confs.csv | 44 |
 | shop_items.csv | 45 |
+| color_gradients.csv | 46 |
+| location_themes.csv | 47 |
+| game_mode_variations.csv | 48 |
+| challenges.csv | 49 |
 | accessories.csv | 50 |
 | local_notification.csv | 51 |
 | emotes.csv | 52 |
@@ -85,3 +90,8 @@ Credits to [Enjoyop](https://github.com/Enjoyop) and [Risporce](https://github.c
 | skin_rarities.csv | 86 |
 | status_effects.csv | 87 |
 | ranked_star_rewards.csv | 88 |
+| collabs.csv | 89 |
+| class_archetypes.csv | 90 |
+| night_market_bundles.csv | 91 |
+| night_market_items.csv | 92 |
+
